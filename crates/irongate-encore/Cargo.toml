@@ -68,7 +68,7 @@ napi-derive = { version = "2", optional = true }
 
 # Utilities
 thiserror = "1.0"
-bytes = "1.5"
+bytes = "1.11"
 bstr = { version = "1.9", optional = true }
 
 [dev-dependencies]
