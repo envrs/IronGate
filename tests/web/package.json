@@ -7,7 +7,7 @@
         "test": "yarn exe $(yarn bin jest)"
     },
     "dependencies": {
-        "next": "^14.2.35"
+        "next": "^15.5.10"
     },
     "devDependencies": {
         "@types/jest": "^29.2.2",
